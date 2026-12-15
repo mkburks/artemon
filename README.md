@@ -4,7 +4,9 @@
 
 ![CI](https://github.com/mkburks/artemon/actions/workflows/ci.yml/badge.svg) ![React 18](https://img.shields.io/badge/React-18-61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6) ![Tailwind](https://img.shields.io/badge/Tailwind-3-38BDF8) ![License: MIT](https://img.shields.io/badge/License-MIT-green)
 
-![Artemon dashboard](https://screenshot2.lovable.dev/bf36fb88-9b89-4185-aae3-4e414a2566cf/id-preview-f8e6a44a--2165b566-042d-48b1-b01a-e2a76f5c0c95.lovable.app-1777051121225.png)
+### [▶ Try the live demo: artemon.vercel.app](https://artemon.vercel.app)
+
+[![Artemon dashboard](https://screenshot2.lovable.dev/bf36fb88-9b89-4185-aae3-4e414a2566cf/id-preview-f8e6a44a--2165b566-042d-48b1-b01a-e2a76f5c0c95.lovable.app-1777051121225.png)](https://artemon.vercel.app)
 
 ## Who it's for
 
@@ -77,6 +79,8 @@ Open http://localhost:8080.
 Artemon builds to static files in `dist/`, so any static host works. The app uses client-side routing, so the host must send unknown paths to `index.html`. This repo already includes the config for the two most common hosts.
 
 ### Vercel (recommended)
+
+The [live demo](https://artemon.vercel.app) runs on Vercel's free Hobby plan.
 
 1. Push this repo to your GitHub account (or fork it).
 2. In Vercel, click **Add New → Project** and import the repo.
