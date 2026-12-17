@@ -2,7 +2,7 @@
 
 **Win the engagement, prove the ROI, keep the client.** Artemon is a workspace for financial consultants: build a proposal in 3 steps, give every client a live dashboard, and track whether your projections came true.
 
-![CI](https://github.com/mkburks/artemon/actions/workflows/ci.yml/badge.svg) ![React 18](https://img.shields.io/badge/React-18-61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6) ![Tailwind](https://img.shields.io/badge/Tailwind-3-38BDF8) ![License: MIT](https://img.shields.io/badge/License-MIT-green)
+![CI](https://github.com/myblackguard/artemon/actions/workflows/ci.yml/badge.svg) ![React 18](https://img.shields.io/badge/React-18-61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6) ![Tailwind](https://img.shields.io/badge/Tailwind-3-38BDF8) ![License: MIT](https://img.shields.io/badge/License-MIT-green)
 
 ### [▶ Try the live demo: artemon.vercel.app](https://artemon.vercel.app)
 
@@ -57,7 +57,7 @@ See [Make it production-ready](#make-it-production-ready) for the path to a live
 You need [Node.js 18+](https://nodejs.org).
 
 ```bash
-git clone https://github.com/mkburks/artemon.git
+git clone https://github.com/myblackguard/artemon.git
 cd artemon
 npm install
 npm run dev
@@ -163,7 +163,7 @@ vercel.json       Vercel route rewrites
 ## Built by
 
 **Michael Burks Jr.** I build AI agents, Claude skills and operator dashboards for small businesses.
-More work: [github.com/mkburks](https://github.com/mkburks)
+More work: [github.com/myblackguard](https://github.com/myblackguard)
 
 Which would save you more hours this month: proposals that write themselves, or reports that do?
 
